@@ -32,7 +32,7 @@ export function Projects() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16 max-w-2xl mx-auto"
         >
-          <h2 className="text-5xl md:text-5xl font-bold mb-4 underline decoration-sky-500">
+          <h2 className="text-5xl text-black md:text-5xl font-bold mb-4 underline decoration-sky-500">
             Featured Projects
           </h2>
           <p className="text-black mx-auto text-sm">

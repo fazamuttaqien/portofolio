@@ -125,12 +125,6 @@ body {
   text-align: center;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  color: var(--text-h);
-}
-
 p {
   margin: 0;
 }
