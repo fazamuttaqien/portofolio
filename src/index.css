@@ -1,24 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-charcoal: #222222;
-  --color-bone: #ffffff;
   --color-mint: #2ee6a6;
   --font-sans: "Poppins", sans-serif;
 }
 
 :root {
-  --charcoal: var(--color-charcoal);
-  --bone: var(--color-bone);
   --mint: var(--color-mint);
 
   --sans: "Poppins", system-ui, "Segoe UI", Roboto, sans-serif;
   --heading: "Poppins", system-ui, "Segoe UI", Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
-  --bg: var(--bone);
   --text: #4b4a5e;
-  --text-h: var(--charcoal);
   --border: rgba(20, 22, 60, 0.14);
   --code-bg: rgba(20, 22, 60, 0.06);
   --accent: var(--mint);
@@ -34,7 +28,6 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: var(--charcoal);
     --text: #c7c2b4;
     --text-h: #f4f1e9;
     --border: rgba(218, 213, 200, 0.16);

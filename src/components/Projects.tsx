@@ -22,7 +22,7 @@ export function Projects() {
       className="py-20 md:py-28 bg-white relative overflow-hidden"
     >
       <div className="absolute top-0 left-1/4 w-96 h-96 rounded-full bg-mint/5 blur-3xl"></div>
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 rounded-full bg-bone/5 blur-3xl"></div>
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 rounded-full bg-white/5 blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
@@ -86,9 +86,7 @@ export function Projects() {
               </div>
 
               <div className="p-6">
-                <h3 className="text-xl font-semibold mb-3">
-                  {project.title}
-                </h3>
+                <h3 className="text-xl font-semibold mb-3">{project.title}</h3>
                 <p className="text-black text-xs text-start line-clamp-3">
                   {project.description}
                 </p>

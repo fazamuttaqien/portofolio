@@ -7,7 +7,7 @@ import { Contact } from "./components/Contact";
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-bone font-sans">
+    <div className="min-h-screen bg-black text-white font-sans">
       <Navbar />
       <main>
         <Hero />
@@ -16,7 +16,7 @@ function App() {
         <Services />
         <Contact />
       </main>
-      <footer className="border-t border-bone/10 py-8">
+      <footer className="border-t border-white/10 py-8">
         <p className="text-center text-sm text-white">
           © 2026 Faza Muttaqien. All rights reserved.
         </p>

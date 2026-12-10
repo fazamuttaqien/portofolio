@@ -37,7 +37,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="py-20 md:py-28 bg-bone relative overflow-hidden"
+      className="py-20 md:py-28 bg-white relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.div
@@ -100,7 +100,7 @@ export function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="your@email.com"
-                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-bone placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors"
+                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-white placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors"
                 />
               </div>
               <div className="mb-4">
@@ -118,7 +118,7 @@ export function Contact() {
                   required
                   rows={5}
                   placeholder="Tell me about your project..."
-                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-bone placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors resize-none"
+                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-white placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors resize-none"
                 />
               </div>
 
