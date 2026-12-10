@@ -1,5 +1,8 @@
 import { motion } from "motion/react";
-import { Mail, Link, GitBranch, Send } from "lucide-react";
+import GithubIcon from "../assets/github.svg";
+import LinkedInIcon from "../assets/linkedin.svg";
+import InstagramIcon from "../assets/instagram.svg";
+import MailIcon from "../assets/mail.svg";
 import { useState } from "react";
 
 export function Contact() {
@@ -26,27 +29,17 @@ export function Contact() {
   };
 
   const socialLinks = [
-    {
-      name: "Email",
-      icon: Mail,
-      link: "mailto:fazamttqn@gmail.com",
-    },
-    {
-      name: "LinkedIn",
-      icon: Link,
-      link: "https://linkedin.com",
-    },
-    {
-      name: "GitHub",
-      icon: GitBranch,
-      link: "https://github.com",
-    },
+    { name: "Instagram", icon: InstagramIcon, link: "https://instagram.com" },
+    { name: "LinkedIn", icon: LinkedInIcon, link: "https://linkedin.com" },
+    { name: "GitHub", icon: GithubIcon, link: "https://github.com" },
   ];
 
   return (
-    <section id="contact" className="py-20 bg-white relative overflow-hidden">
+    <section
+      id="contact"
+      className="py-20 md:py-28 bg-bone relative overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Section Title */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -54,18 +47,18 @@ export function Contact() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl mb-4">
-            <span className="text-black font-bold">
-              Get In Touch
-            </span>
-          </h2>
-          <p className="text-black max-w-2xl mx-auto">
-            Have a project in mind or want to collaborate? Let's connect and
-            create something amazing together.
-          </p>
+          <div className="max-w-2xl mx-auto">
+            <h2 className="text-5xl md:text-5xl mb-4 text-black font-bold underline decoration-sky-500">
+              Contact
+            </h2>
+            <p className="text-black text-sm">
+              Have a project in mind or want to collaborate? Let's connect and
+              create something amazing together.
+            </p>
+          </div>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 max-w-6xl mx-auto items-start">
           {/* Contact Form */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -74,8 +67,11 @@ export function Contact() {
             transition={{ duration: 0.6 }}
           >
             <form onSubmit={handleSubmit} className="space-y-6">
-              <div>
-                <label htmlFor="name" className="block text-black mb-2">
+              <div className="mb-4">
+                <label
+                  htmlFor="name"
+                  className="block text-md font-semibold text-black mb-2 text-start"
+                >
                   Name
                 </label>
                 <input
@@ -85,13 +81,15 @@ export function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-gray-950 rounded-md focus:outline-none text-white backdrop-blur-xl transition-colors"
-                  // placeholder="Your name"
+                  placeholder="Your name"
+                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-white placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors"
                 />
               </div>
-
-              <div>
-                <label htmlFor="email" className="block text-black mb-2">
+              <div className="mb-4">
+                <label
+                  htmlFor="email"
+                  className="block text-md font-semibold text-black mb-2 text-start"
+                >
                   Email
                 </label>
                 <input
@@ -101,13 +99,15 @@ export function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-black rounded-md focus:outline-none text-white backdrop-blur-xl transition-colors"
-                  // placeholder="your.email@example.com"
+                  placeholder="your@email.com"
+                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-bone placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors"
                 />
               </div>
-
-              <div>
-                <label htmlFor="message" className="block text-black mb-2">
+              <div className="mb-4">
+                <label
+                  htmlFor="message"
+                  className="block text-md font-semibold text-black mb-2 text-start"
+                >
                   Message
                 </label>
                 <textarea
@@ -116,9 +116,9 @@ export function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   required
-                  rows={6}
-                  className="w-full px-4 py-3 bg-black rounded-md focus:outline-none text-white backdrop-blur-xl transition-colors resize-none"
-                  // placeholder="Tell me about your project..."
+                  rows={5}
+                  placeholder="Tell me about your project..."
+                  className="w-full px-4 py-3 bg-white border border-black/20 rounded-sm text-bone placeholder:text-black placeholder:text-sm focus:border-black focus:outline-none transition-colors resize-none"
                 />
               </div>
 
@@ -126,10 +126,9 @@ export function Contact() {
                 type="submit"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full px-8 py-4 bg-black rounded-md hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2"
+                className="w-full px-8 py-4 bg-black text-midnight font-semibold rounded-sm shadow-card transition-all duration-300 flex items-center justify-center gap-2"
               >
                 Send Message
-                <Send size={20} />
               </motion.button>
             </form>
           </motion.div>
@@ -142,30 +141,36 @@ export function Contact() {
             transition={{ duration: 0.6 }}
             className="flex flex-col justify-center"
           >
-            <div className="backdrop-blur-xl border border-black rounded-md p-8">
-              <h3 className="text-2xl mb-6 text-black font-bold">
+            <div className="bg-white text-midnight rounded-md p-8 shadow-card">
+              <h3 className="text-2xl font-bold mb-6 text-black">
                 Let's Connect
               </h3>
-
-              <p className="text-black mb-8">
-                I'm always open to discussing new projects, creative ideas, or
-                opportunities to be part of your vision.
-              </p>
-
-              <div className="space-y-4 mb-8">
-                <div className="flex items-center gap-4 text-gray-300">
-                  <div className="w-10 h-10 rounded-lg bg-black flex items-center justify-center">
-                    <Mail size={20} className="text-white" />
-                  </div>
-                  <div>
-                    <div className="text-sm text-black">Email</div>
-                    <p className="text-black">fazamttqn@gmail.com</p>
-                  </div>
+              <div className="mb-6">
+                <p className="text-black">
+                  I'm always open to discussing new projects, creative ideas, or
+                  opportunities to be part of your vision.
+                </p>
+              </div>
+              <div className="my-3">
+                <p className="text-sm font-semibold text-start text-black">
+                  Email
+                </p>
+              </div>
+              <div className="flex items-center gap-4 mb-8">
+                <img src={MailIcon} alt="mail" width={40} height={40} />
+                <div>
+                  <p className="font-medium text-sm text-black">
+                    fazamttqn@gmail.com
+                  </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="text-black mb-4">Follow Me</h4>
+                <div className="my-3">
+                  <p className="font-semibold text-start text-sm text-black">
+                    Follow Me
+                  </p>
+                </div>
                 <div className="flex gap-4">
                   {socialLinks.map((social, index) => (
                     <motion.a
@@ -173,14 +178,20 @@ export function Contact() {
                       href={social.link}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={social.name}
                       initial={{ opacity: 0, y: 20 }}
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true }}
                       transition={{ duration: 0.4, delay: index * 0.1 }}
                       whileHover={{ scale: 1.1, y: -5 }}
-                      className={`w-12 h-12 rounded-xl bg-black flex items-center justify-center hover:shadow-lg transition-all duration-300`}
+                      className="flex items-center justify-center duration-300"
                     >
-                      <social.icon className="text-white" size={24} />
+                      <img
+                        src={social.icon}
+                        alt={social.name}
+                        width={40}
+                        height={40}
+                      />
                     </motion.a>
                   ))}
                 </div>

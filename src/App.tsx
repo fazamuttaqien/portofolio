@@ -7,13 +7,20 @@ import { Contact } from "./components/Contact";
 
 function App() {
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-black text-bone font-sans">
       <Navbar />
-      <Hero />
-      <About />
-      <Projects />
-      <Services />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Projects />
+        <Services />
+        <Contact />
+      </main>
+      <footer className="border-t border-bone/10 py-8">
+        <p className="text-center text-sm text-white">
+          © 2026 Faza Muttaqien. All rights reserved.
+        </p>
+      </footer>
     </div>
   );
 }
