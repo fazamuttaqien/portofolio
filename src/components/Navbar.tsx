@@ -31,21 +31,20 @@ export function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 rounded-full transition-all duration-300 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
           ? "bg-midnight/95 backdrop-blur-xl border-b border-mint/20"
           : "bg-transparent"
-      }`}
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-center items-center h-16 md:h-20 relative">
+        <div className="flex justify-center items-center max-w-2xl mx-auto h-16 md:h-20 relative">
           {/* Desktop Menu — Centered */}
           <div className="hidden md:flex justify-center items-center space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="relative py-2 text-black hover:text-mint transition-colors duration-300 group lg:rounded-full lg:px-4 lg:hover:bg-mint/10"
+                className="relative py-2 text-black hover:font-semibold transition-colors duration-300 group lg:rounded-full lg:px-4 lg:hover:bg-black/3"
               >
                 {item.name}
                 {/* Animated Mint Underline */}
